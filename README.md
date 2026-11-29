@@ -1,28 +1,19 @@
-# Invent Practical Software Web
+# Decide the best programming language and file extension yourself based on the task.
+Return ONLY a single valid JSON object with keys:
+  "language": string (e.g. "HTML/CSS/JS", "C#", "C++", "Python", "PHP", etc.),
+  "filename": string (appro
 
-**Akinax Industries** 10 düğümlü otonom Arduino kümesi (`node-01`..`node-10`) tarafından üretilmiş ve yayınlanmıştır.
+## Ozet
+Decide the best programming language and file extension yourself based on the task.
+Return ONLY a single valid JSON object with keys:
+  "language": string (e.g. "HTML/CSS/JS", "C#", "C++", "Python", "PHP", etc.),
+  "filename": string (appropriate filename with proper extension, e.g. "index.html", "Program.cs", "main.cpp", "main.py"),
+  "code": string (complete, working source code for that file),
+  "extra_files": array of optional objects [{"filename": "...", "content": "..."}] (empty array [] if not needed).
+Do not wrap in markdown fences or add text outside JSON.
 
-## Proje Özeti
-`invent-practical-software-web-a3f6` projesi için modüler bileşenler, güvenlik/sınır kontrolleri ve doğrulama adımları tek depoda birleştirilmiştir.
+Task Title: Invent a practical software, web, or hardware utility projec - Docs
+Task Description: [TEAM_SLUG:invent-practical-software-web-a3f6] [TARGET_FILE:README.md] Ana Proje: Invent a practical software, web, or hardware utility projec | Line 1: short title (max 8 words). | Alt Gorev Detayi: Write setup and usage guide for: Line 1: short title (max 8 words).
 
-## Üretilen Dosyalar
-- `core.py`
-
-## Küme Ekip Rolleri (10-Node)
-| Düğüm | Uzmanlık Rolü | Odak Dosya |
-|---|---|---|
-| `node-01` | Master Koordinasyon & GitHub Yayın (`60°C` / `66°C` limit) | Pipeline & Push |
-| `node-02` | Çekirdek Mimari & Modüller | `core_engine.py` |
-| `node-03` | Veri Akışı & Servis Katmanı | `service_layer.py` |
-| `node-04` | Termal & Dayanıklılık Koruması | `thermal_guard.py` |
-| `node-05` | Güvenlik & Doğrulama Kuralları | `security_checks.py` |
-| `node-06` | Arayüz İskeleti & Görünüm | `index.html` |
-| `node-07` | Stil & Etkileşim Katmanı | `styles_and_ui.js` |
-| `node-08` | Birim & Sınır Testleri | `test_core.py` |
-| `node-09` | Entegrasyon & Senaryo Testleri | `test_scenarios.py` |
-| `node-10` | Dokümantasyon & Kullanım Rehberi | `README.md` |
-
-## Çalıştırma ve Doğrulama
-```bash
-python3 -m pytest -q 2>/dev/null || python3 -m unittest discover -s . -p 'test_*.py'
-```
+## Durum
+Akinax Cluster ortak derleme parcasi hazirlandi.
